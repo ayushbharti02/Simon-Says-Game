@@ -1,0 +1,94 @@
+body {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 400;
+  font-size: 1.35;
+  line-height: 1.65;
+  letter-spacing: -0.01em;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  overflow-y: scroll;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.green {
+  height: 10rem;
+  width: 10rem;
+  border-radius: 50%;
+  background-color: #63acc0;
+  border: 8px solid black;
+}
+.red {
+  height: 10rem;
+  width: 10rem;
+  border-radius: 50%;
+  background-color: #d95980;
+  border: 8px solid black;
+}
+.blue {
+  height: 10rem;
+  width: 10rem;
+  border-radius: 50%;
+  background-color: cornflowerblue;
+  border: 8px solid black;
+}
+.yellow {
+  height: 10rem;
+  width: 10rem;
+  border-radius: 50%;
+  background-color: #f99b45;
+  border: 8px solid black;
+}
+
+.game {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 10px solid black;
+  background-color: slategrey;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+  width: 500px;
+  gap: 15px;
+  border-radius: 50%;
+  box-shadow: 0 0 25px gray;
+}
+
+.game .text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-weight: 800;
+  font-size: x-large;
+}
+
+.disp {
+  display: block;
+}
+
+.headingbox {
+  text-align: center;
+}
+.displaybox {
+  text-align: center;
+}
+
+.white-bg {
+  background-color: white;
+}
+
+.body-bg {
+  background-color: rgb(240, 93, 93);
+}
+
